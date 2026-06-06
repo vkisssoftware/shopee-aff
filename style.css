@@ -1,0 +1,348 @@
+/* General Styles */
+:root {
+    --primary-color: #ee4d2d;
+    --secondary-color: #f5f5f5;
+    --text-color: #333;
+    --border-color: #ddd;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: var(--text-color);
+}
+
+/* Navbar */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.navbar-brand i {
+    margin-right: 0.5rem;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    border: none;
+    font-weight: 600;
+}
+
+/* Form Controls */
+.form-control, .form-control-lg {
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-control-lg:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(238, 77, 45, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 0.7rem;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-danger {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-danger:hover {
+    background-color: #d73c1f;
+    border-color: #d73c1f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(238, 77, 45, 0.3);
+}
+
+.btn-outline-danger {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Statistics Cards */
+.bg-gradient {
+    background: linear-gradient(135deg, #f5f5f5 0%, #fff 100%) !important;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.card.bg-gradient:hover {
+    border-color: var(--primary-color);
+}
+
+/* Link Item */
+.link-item {
+    background: white;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.link-item:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+.link-item-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-color);
+    margin-bottom: 0.8rem;
+    word-break: break-word;
+}
+
+.link-item-url {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    padding: 0.8rem;
+    font-size: 0.9rem;
+    font-family: 'Courier New', monospace;
+    word-break: break-all;
+    margin-bottom: 1rem;
+    border: 1px solid #e0e0e0;
+    color: #495057;
+}
+
+.link-item-stats {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+    flex-wrap: wrap;
+}
+
+.stat-badge {
+    background-color: #f0f0f0;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stat-badge i {
+    font-size: 1rem;
+}
+
+/* Action Buttons in Link Item */
+.link-item-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.link-item-actions .btn {
+    flex: 1;
+    min-width: 100px;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.btn-copy {
+    background-color: #198754;
+    color: white;
+    border: none;
+}
+
+.btn-copy:hover {
+    background-color: #157347;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(25, 135, 84, 0.3);
+}
+
+.btn-click {
+    background-color: #0dcaf0;
+    color: white;
+    border: none;
+}
+
+.btn-click:hover {
+    background-color: #31d5e6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(13, 202, 240, 0.3);
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+
+.btn-delete:hover {
+    background-color: #bb2d3b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(220, 53, 69, 0.3);
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 8px;
+    border: none;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.alert-info {
+    background-color: #e7f3ff;
+    border-left: 4px solid #0dcaf0;
+    color: #0c5377;
+}
+
+.alert-info .alert-heading {
+    color: #0c5377;
+}
+
+.alert-success {
+    background-color: #d1e7dd;
+    border-left: 4px solid #198754;
+}
+
+/* Code Block */
+code {
+    background-color: #f8f9fa;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    color: var(--primary-color);
+    font-family: 'Courier New', monospace;
+}
+
+/* Toast Notification */
+.toast {
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Card Styling */
+.card.sticky-lg-top {
+    top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .sticky-lg-top {
+        position: static !important;
+    }
+
+    .link-item-actions .btn {
+        flex: 1;
+    }
+    
+    .row.justify-content-center > div {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-text {
+        display: none;
+    }
+
+    .link-item {
+        padding: 1rem;
+    }
+
+    .link-item-actions {
+        flex-direction: column;
+    }
+
+    .link-item-actions .btn {
+        width: 100%;
+    }
+
+    .stat-badge {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .link-item-stats {
+        flex-direction: column;
+    }
+}
+
+/* Loading Animation */
+.spinner-small {
+    width: 1rem;
+    height: 1rem;
+    display: inline-block;
+}
+
+/* Copy Animation */
+.copy-animation {
+    animation: copyPulse 0.6s ease;
+}
+
+@keyframes copyPulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+        background-color: #d4edda;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Smooth Transitions */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Focus Styles */
+.btn:focus,
+.form-control:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
